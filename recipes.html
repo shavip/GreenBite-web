@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Healthy Recipes - GreenBite</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="recipes.css">
+</head>
+<body>
+    <header>
+        <div class="container header-inner">
+            <a href="index.html" class="logo">
+                <i class="fas fa-leaf"></i>GreenBite
+            </a>
+            
+            <div class="menu-toggle" id="menu-toggle">
+                <i class="fas fa-bars"></i>
+            </div>
+            
+            <nav>
+                <ul id="nav-menu">
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="recipes.html" class="active">Recipes</a></li>
+                    <li><a href="calculator.html">Calculator</a></li>
+                    <li><a href="workouts.html">Workouts</a></li>
+                    <li><a href="mindfulness.html">Mindfulness</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <section class="page-header">
+        <div class="container">
+            <h1>Healthy Recipes</h1>
+            <p>Discover delicious and nutritious recipes to fuel your body and support your wellness journey.</p>
+        </div>
+    </section>
+
+    <div class="container">
+        <div class="filters">
+            <div class="filter-group">
+                <label for="category-filter">Category:</label>
+                <select id="category-filter">
+                    <option value="all">All Categories</option>
+                    <option value="breakfast">Breakfast</option>
+                    <option value="lunch">Lunch</option>
+                    <option value="dinner">Dinner</option>
+                    <option value="snack">Snacks</option>
+                    <option value="smoothie">Smoothies</option>
+                </select>
+            </div>
+            
+            <div class="filter-group search-box">
+                <input type="text" id="search-input" placeholder="Search recipes...">
+            </div>
+        </div>
+
+        <div class="recipe-grid" id="recipe-grid">
+        </div>
+    </div>
+
+    <div class="modal" id="recipe-modal">
+        <div class="modal-content">
+            <span class="close-modal" id="close-modal">&times;</span>
+            
+            <div class="modal-header">
+                <h2 class="modal-title" id="modal-title">Recipe Details</h2>
+                <span class="modal-category" id="modal-category"></span>
+            </div>
+            
+            <img src="data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iNDAwIiBoZWlnaHQ9IjMwMCIgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIj48cmVjdCB3aWR0aD0iMTAwJSIgaGVpZ2h0PSIxMDAlIiBmaWxsPSIjZWVlZWVlIi8+PHRleHQgeD0iNTAlIiB5PSI1MCUiIGZvbnQtZmFtaWx5PSJBcmlhbCwgc2Fucy1zZXJpZiIgZm9udC1zaXplPSIyNCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZG9taW5hbnQtYmFzZWxpbmU9Im1pZGRsZSIgZmlsbD0iIzk5OSI+UmVjaXBlIEltYWdlPC90ZXh0Pjwvc3ZnPg==" alt="Recipe image" class="modal-image" id="modal-image">
+            
+            <div class="modal-section">
+                <h3>Ingredients</h3>
+                <ul class="ingredients-list" id="modal-ingredients"></ul>
+            </div>
+            
+            <div class="modal-section">
+                <h3>Preparation</h3>
+                <ol class="steps-list" id="modal-steps"></ol>
+            </div>
+            
+            <div class="modal-section">
+                <h3>Nutrition Information</h3>
+                <table class="nutrition-table">
+                    <thead>
+                        <tr>
+                            <th>Nutrient</th>
+                            <th>Amount</th>
+                            <th>% Daily Value</th>
+                        </tr>
+                    </thead>
+                    <tbody id="modal-nutrition">
+                    </tbody>
+                </table>
+            </div>
+        </div>
+    </div>
+
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-column">
+                    <h3>GreenBite</h3>
+                    <p>Helping you live a healthier, happier life through balanced nutrition and mindful practices.</p>
+                </div>
+                <div class="footer-column">
+                    <h3>Quick Links</h3>
+                    <ul>
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="recipes.html">Recipes</a></li>
+                        <li><a href="calculator.html">Calculator</a></li>
+                        <li><a href="workouts.html">Workouts</a></li>
+                    </ul>
+                </div>
+                <div class="footer-column">
+                    <h3>Connect With Us</h3>
+                    <div class="social-links">
+                        <a href="#"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                    </div>
+                </div>
+            </div>
+            <div class="copyright">
+                <p>&copy; 2023 GreenBite. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="recipes.js"></script>
+</body>
+</html>

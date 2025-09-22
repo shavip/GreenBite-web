@@ -1,0 +1,254 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mindfulness - GreenBite</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="mindfulness.css">
+</head>
+<body>
+    <header>
+        <div class="container header-inner">
+            <a href="index.html" class="logo">
+                <i class="fas fa-leaf"></i>GreenBite
+            </a>
+            
+            <div class="menu-toggle" id="menu-toggle">
+                <i class="fas fa-bars"></i>
+            </div>
+            
+            <nav>
+                <ul id="nav-menu">
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="recipes.html">Recipes</a></li>
+                    <li><a href="calculator.html">Calculator</a></li>
+                    <li><a href="workouts.html">Workouts</a></li>
+                    <li><a href="mindfulness.html" class="active">Mindfulness</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <section class="page-header">
+        <div class="container">
+            <h1>Mindfulness & Meditation</h1>
+            <p>Find your inner peace with guided breathing exercises, meditation timers, and ambient sounds.</p>
+        </div>
+    </section>
+
+    <section class="breathing-section">
+        <div class="container">
+            <h2>Guided Breathing Exercise</h2>
+            <div class="breathing-container">
+                <div class="breathing-circle" id="breathing-circle">
+                    <div class="breathing-text" id="breathing-text">Breathe In</div>
+                </div>
+                <div class="breathing-controls">
+                    <button class="breathing-btn" id="start-breathing">
+                        <i class="fas fa-play"></i> Start Breathing
+                    </button>
+                    <button class="breathing-btn secondary" id="stop-breathing" disabled>
+                        <i class="fas fa-stop"></i> Stop
+                    </button>
+                </div>
+                <div class="breathing-stats">
+                    <div class="stat">
+                        <span class="stat-value" id="breath-count">0</span>
+                        <span class="stat-label">Breaths</span>
+                    </div>
+                    <div class="stat">
+                        <span class="stat-value" id="session-time">0:00</span>
+                        <span class="stat-label">Time</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="meditation-section">
+        <div class="container">
+            <h2>Meditation Timer</h2>
+            <div class="meditation-container">
+                <div class="timer-display">
+                    <div class="time-circle">
+                        <div class="time-text">
+                            <span id="meditation-minutes">05</span>:<span id="meditation-seconds">00</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="timer-controls">
+                    <div class="time-selector">
+                        <button class="time-option" data-minutes="5">5 min</button>
+                        <button class="time-option" data-minutes="10">10 min</button>
+                        <button class="time-option" data-minutes="15">15 min</button>
+                        <button class="time-option" data-minutes="20">20 min</button>
+                    </div>
+                    <div class="timer-buttons">
+                        <button class="timer-btn" id="start-meditation">
+                            <i class="fas fa-play"></i> Start
+                        </button>
+                        <button class="timer-btn" id="pause-meditation" disabled>
+                            <i class="fas fa-pause"></i> Pause
+                        </button>
+                        <button class="timer-btn" id="reset-meditation">
+                            <i class="fas fa-redo"></i> Reset
+                        </button>
+                    </div>
+                </div>
+                <div class="session-stats">
+                    <div class="stat">
+                        <span class="stat-value" id="total-sessions">0</span>
+                        <span class="stat-label">Sessions</span>
+                    </div>
+                    <div class="stat">
+                        <span class="stat-value" id="total-time">0</span>
+                        <span class="stat-label">Total Minutes</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="sounds-section">
+        <div class="container">
+            <h2>Ambient Sounds</h2>
+            <p class="section-subtitle">Select sounds to create a peaceful environment for your practice</p>
+            <div class="sounds-grid">
+                <div class="sound-card" data-sound="rain">
+                    <div class="sound-icon">
+                        <i class="fas fa-cloud-rain"></i>
+                    </div>
+                    <h3>Rain</h3>
+                    <div class="sound-controls">
+                        <button class="sound-btn">
+                            <i class="fas fa-play"></i>
+                        </button>
+                        <div class="volume-control">
+                            <input type="range" min="0" max="100" value="50" class="volume-slider">
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="sound-card" data-sound="forest">
+                    <div class="sound-icon">
+                        <i class="fas fa-tree"></i>
+                    </div>
+                    <h3>Forest</h3>
+                    <div class="sound-controls">
+                        <button class="sound-btn">
+                            <i class="fas fa-play"></i>
+                        </button>
+                        <div class="volume-control">
+                            <input type="range" min="0" max="100" value="50" class="volume-slider">
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="sound-card" data-sound="waves">
+                    <div class="sound-icon">
+                        <i class="fas fa-water"></i>
+                    </div>
+                    <h3>Ocean Waves</h3>
+                    <div class="sound-controls">
+                        <button class="sound-btn">
+                            <i class="fas fa-play"></i>
+                        </button>
+                        <div class="volume-control">
+                            <input type="range" min="0" max="100" value="50" class="volume-slider">
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="sound-card" data-sound="fire">
+                    <div class="sound-icon">
+                        <i class="fas fa-fire"></i>
+                    </div>
+                    <h3>Fireplace</h3>
+                    <div class="sound-controls">
+                        <button class="sound-btn">
+                            <i class="fas fa-play"></i>
+                        </button>
+                        <div class="volume-control">
+                            <input type="range" min="0" max="100" value="50" class="volume-slider">
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="tips-section">
+        <div class="container">
+            <h2>Meditation Tips</h2>
+            <div class="tips-grid">
+                <div class="tip-card">
+                    <div class="tip-icon">
+                        <i class="fas fa-chair"></i>
+                    </div>
+                    <h3>Comfortable Position</h3>
+                    <p>Sit in a comfortable position with your back straight but relaxed. You can sit on a chair, cushion, or the floor.</p>
+                </div>
+                
+                <div class="tip-card">
+                    <div class="tip-icon">
+                        <i class="fas fa-wind"></i>
+                    </div>
+                    <h3>Focus on Breath</h3>
+                    <p>Pay attention to your natural breathing pattern. Notice the sensation of air moving in and out of your body.</p>
+                </div>
+                
+                <div class="tip-card">
+                    <div class="tip-icon">
+                        <i class="fas fa-brain"></i>
+                    </div>
+                    <h3>Notice Thoughts</h3>
+                    <p>When thoughts arise, acknowledge them without judgment and gently return your focus to your breath.</p>
+                </div>
+                
+                <div class="tip-card">
+                    <div class="tip-icon">
+                        <i class="fas fa-clock"></i>
+                    </div>
+                    <h3>Consistent Practice</h3>
+                    <p>Start with short sessions (5-10 minutes) and gradually increase the duration as you become more comfortable.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-column">
+                    <h3>GreenBite</h3>
+                    <p>Helping you live a healthier, happier life through balanced nutrition and mindful practices.</p>
+                </div>
+                <div class="footer-column">
+                    <h3>Quick Links</h3>
+                    <ul>
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="recipes.html">Recipes</a></li>
+                        <li><a href="calculator.html">Calculator</a></li>
+                        <li><a href="workouts.html">Workouts</a></li>
+                    </ul>
+                </div>
+                <div class="footer-column">
+                    <h3>Connect With Us</h3>
+                    <div class="social-links">
+                        <a href="#"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                    </div>
+                </div>
+            </div>
+            <div class="copyright">
+                <p>&copy; 2023 GreenBite. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="mindfulness.js"></script>
+</body>
+</html>

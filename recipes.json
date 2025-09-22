@@ -1,0 +1,169 @@
+{
+  "recipes": [
+    {
+      "id": 1,
+      "title": "Avocado Toast with Poached Eggs",
+      "description": "A delicious and protein-packed breakfast that will keep you full until lunch.",
+      "image": "images/avc.png",
+      "category": "breakfast",
+      "ingredients": [
+        "2 slices whole grain bread",
+        "1 ripe avocado",
+        "2 eggs",
+        "1 tbsp lemon juice",
+        "Salt and pepper to taste",
+        "Red pepper flakes (optional)",
+        "Fresh cilantro for garnish"
+      ],
+      "steps": [
+        "Toast the bread until golden and crispy.",
+        "Cut the avocado in half, remove the pit, and scoop the flesh into a bowl.",
+        "Mash the avocado with lemon juice, salt, and pepper.",
+        "Bring a pot of water to a gentle simmer and poach the eggs for 3-4 minutes.",
+        "Spread the mashed avocado on the toast and top with poached eggs.",
+        "Season with additional salt, pepper, and red pepper flakes if desired.",
+        "Garnish with fresh cilantro and serve immediately."
+      ],
+      "nutrition": [
+        { "nutrient": "Calories", "amount": "350 kcal", "dailyValue": "18%" },
+        { "nutrient": "Protein", "amount": "15 g", "dailyValue": "30%" },
+        { "nutrient": "Carbs", "amount": "25 g", "dailyValue": "8%" },
+        { "nutrient": "Fat", "amount": "22 g", "dailyValue": "34%" },
+        { "nutrient": "Fiber", "amount": "10 g", "dailyValue": "40%" }
+      ]
+    },
+    {
+      "id": 2,
+      "title": "Quinoa Salad with Roasted Vegetables",
+      "description": "A nutrient-dense salad perfect for lunch or as a side dish.",
+      "image": "images/veg.png",
+      "category": "lunch",
+      "ingredients": [
+        "1 cup quinoa, rinsed",
+        "2 cups vegetable broth",
+        "1 bell pepper, diced",
+        "1 zucchini, diced",
+        "1 cup cherry tomatoes, halved",
+        "1/2 red onion, sliced",
+        "2 tbsp olive oil",
+        "1 lemon, juiced",
+        "1/4 cup fresh parsley, chopped",
+        "Salt and pepper to taste"
+      ],
+      "steps": [
+        "Preheat oven to 400°F (200°C).",
+        "Cook quinoa in vegetable broth according to package instructions.",
+        "Toss vegetables with olive oil, salt, and pepper, then spread on a baking sheet.",
+        "Roast vegetables for 20-25 minutes until tender and slightly caramelized.",
+        "In a large bowl, combine cooked quinoa and roasted vegetables.",
+        "Add lemon juice and fresh parsley, then toss to combine.",
+        "Season with additional salt and pepper if needed.",
+        "Serve warm or chilled."
+      ],
+      "nutrition": [
+        { "nutrient": "Calories", "amount": "280 kcal", "dailyValue": "14%" },
+        { "nutrient": "Protein", "amount": "9 g", "dailyValue": "18%" },
+        { "nutrient": "Carbs", "amount": "42 g", "dailyValue": "14%" },
+        { "nutrient": "Fat", "amount": "9 g", "dailyValue": "14%" },
+        { "nutrient": "Fiber", "amount": "7 g", "dailyValue": "28%" }
+      ]
+    },
+    {
+      "id": 3,
+      "title": "Salmon with Steamed Vegetables",
+      "description": "A light and healthy dinner option rich in omega-3 fatty acids.",
+      "image": "images/salmon.png",
+      "category": "dinner",
+      "ingredients": [
+        "2 salmon fillets",
+        "1 bunch asparagus",
+        "1 cup broccoli florets",
+        "1 carrot, julienned",
+        "2 cloves garlic, minced",
+        "1 tbsp olive oil",
+        "1 lemon, sliced",
+        "Fresh dill for garnish",
+        "Salt and pepper to taste"
+      ],
+      "steps": [
+        "Preheat oven to 375°F (190°C).",
+        "Place salmon on a baking sheet lined with parchment paper.",
+        "Season salmon with salt, pepper, and minced garlic.",
+        "Arrange lemon slices on top of the salmon.",
+        "Toss vegetables with olive oil, salt, and pepper.",
+        "Spread vegetables around the salmon on the baking sheet.",
+        "Bake for 15-20 minutes until salmon is cooked through and vegetables are tender.",
+        "Garnish with fresh dill and serve immediately."
+      ],
+      "nutrition": [
+        { "nutrient": "Calories", "amount": "420 kcal", "dailyValue": "21%" },
+        { "nutrient": "Protein", "amount": "35 g", "dailyValue": "70%" },
+        { "nutrient": "Carbs", "amount": "15 g", "dailyValue": "5%" },
+        { "nutrient": "Fat", "amount": "25 g", "dailyValue": "38%" },
+        { "nutrient": "Omega-3", "amount": "2.5 g", "dailyValue": "150%" }
+      ]
+    },
+    {
+      "id": 4,
+      "title": "Green Power Smoothie",
+      "description": "A refreshing and nutrient-packed smoothie to start your day right.",
+      "image": "images/gps.png",
+      "category": "smoothie",
+      "ingredients": [
+        "1 cup spinach",
+        "1/2 banana, frozen",
+        "1/2 cup pineapple chunks",
+        "1 tbsp chia seeds",
+        "1 cup almond milk",
+        "1/2 cup Greek yogurt",
+        "1 tsp honey (optional)"
+      ],
+      "steps": [
+        "Add all ingredients to a blender.",
+        "Blend on high until smooth and creamy.",
+        "Add more almond milk if needed to reach desired consistency.",
+        "Taste and adjust sweetness with honey if desired.",
+        "Pour into a glass and enjoy immediately."
+      ],
+      "nutrition": [
+        { "nutrient": "Calories", "amount": "220 kcal", "dailyValue": "11%" },
+        { "nutrient": "Protein", "amount": "12 g", "dailyValue": "24%" },
+        { "nutrient": "Carbs", "amount": "35 g", "dailyValue": "12%" },
+        { "nutrient": "Fat", "amount": "5 g", "dailyValue": "8%" },
+        { "nutrient": "Fiber", "amount": "8 g", "dailyValue": "32%" }
+      ]
+    },
+    {
+      "id": 5,
+      "title": "Energy Balls",
+      "description": "Perfect healthy snack for when you need a quick energy boost.",
+      "image": "images/Screenshot 2025-09-21 203950.png",
+      "category": "snack",
+      "ingredients": [
+        "1 cup dates, pitted",
+        "1 cup almonds",
+        "2 tbsp cocoa powder",
+        "1/4 cup shredded coconut",
+        "1 tbsp chia seeds",
+        "1 tsp vanilla extract",
+        "Pinch of salt"
+      ],
+      "steps": [
+        "Add dates and almonds to a food processor and pulse until finely chopped.",
+        "Add remaining ingredients and process until the mixture comes together.",
+        "If the mixture is too dry, add a teaspoon of water.",
+        "Roll into small balls (about 1 tablespoon each).",
+        "Optional: Roll balls in additional shredded coconut.",
+        "Refrigerate for at least 30 minutes before serving.",
+        "Store in an airtight container in the refrigerator for up to 2 weeks."
+      ],
+      "nutrition": [
+        { "nutrient": "Calories", "amount": "110 kcal", "dailyValue": "6%" },
+        { "nutrient": "Protein", "amount": "3 g", "dailyValue": "6%" },
+        { "nutrient": "Carbs", "amount": "12 g", "dailyValue": "4%" },
+        { "nutrient": "Fat", "amount": "7 g", "dailyValue": "11%" },
+        { "nutrient": "Fiber", "amount": "3 g", "dailyValue": "12%" }
+      ]
+    }
+  ]
+}
